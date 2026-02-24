@@ -1,0 +1,9 @@
+# Archivos compilados de Maven (No se suben)
+target/
+
+# Bases de datos y archivos de evidencia (Por seguridad forense)
+*.db
+evidencias.db
+
+# Configuraciones locales del editor de código
+.vscode/
